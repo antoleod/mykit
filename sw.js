@@ -1,4 +1,4 @@
-const BUILD = '63e231e60588';
+const BUILD = '06d19583bea5';
 const CACHE_NAME = 'MyKit-shell-' + BUILD;
 const RUNTIME_CACHE = 'MyKit-static-' + BUILD;
 const BASE = self.location.pathname.replace(/\/sw\.js$/, '');
@@ -12,7 +12,7 @@ const APP_SHELL = [
   "/mykit/favicon.png",
   "/mykit/icon-192.png",
   "/mykit/icon-512.png",
-  "/mykit/AppEntry-dd73da3b77cfd3e369124005a6b7e8f9.js"
+  "/mykit/AppEntry-38a8f7e862e122fcb544620571e24f1d.js"
 ];
 const STATIC_EXTENSIONS = /\.(js|css|woff2?|ttf|otf|eot|png|jpg|jpeg|gif|svg|ico|webp)(\?.*)?$/i;
 
