@@ -1,4 +1,4 @@
-const BUILD = '06d19583bea5';
+const BUILD = 'd583c7c94c86';
 const CACHE_NAME = 'MyKit-shell-' + BUILD;
 const RUNTIME_CACHE = 'MyKit-static-' + BUILD;
 const BASE = self.location.pathname.replace(/\/sw\.js$/, '');
@@ -8,12 +8,23 @@ const APP_SHELL = [
   "/mykit/login/",
   "/mykit/app/",
   "/mykit/manifest.webmanifest",
+  "/mykit/sw-register.js",
   "/mykit/favicon.ico",
   "/mykit/favicon.png",
   "/mykit/icon-192.png",
   "/mykit/icon-512.png",
-  "/mykit/AppEntry-38a8f7e862e122fcb544620571e24f1d.js"
+  "/mykit/AppEntry-df132c66b863dde8238dfab77e0f5ead.js",
+  "/mykit/assets/assets/mykit-orbit.7de8ac1d999aaeea32d8cd25bf243dc6.jpg",
+  "/mykit/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf",
+  "/mykit/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialCommunityIcons.6e435534bd35da5fef04168860a9b8fa.ttf",
+  "/mykit/_expo/static/js/web/imageSync-6179a0061c9accafeb7cf033708a9e69.js",
+  "/mykit/_expo/static/js/web/index-0c1d499b5b37d17d528ceb78c9e92066.js",
+  "/mykit/_expo/static/js/web/index-a458ed82d99ff1276aadf572c2dd3902.js",
+  "/mykit/_expo/static/js/web/index-aabbe6bc1114ccc25ef9bbd2295fb729.js",
+  "/mykit/_expo/static/js/web/index-fcf65cafd745acd690c235ded2cffd0c.js"
 ];
+// Expo puts a content hash in these names, so a cached copy can never be stale.
+const HASHED_ASSET = /[.-][a-f0-9]{32}\.[a-z0-9]+$/;
 const STATIC_EXTENSIONS = /\.(js|css|woff2?|ttf|otf|eot|png|jpg|jpeg|gif|svg|ico|webp)(\?.*)?$/i;
 
 self.addEventListener('install', (event) => {
@@ -82,6 +93,7 @@ self.addEventListener('fetch', (event) => {
       const runtimeCache = await caches.open(RUNTIME_CACHE);
       const cached = (await shellCache.match(request)) || (await runtimeCache.match(request));
       if (cached) {
+        if (HASHED_ASSET.test(url.pathname)) return cached;
         event.waitUntil(fetch(request).then((response) => {
           if (response.ok && response.type !== 'opaque') return runtimeCache.put(request, response.clone());
         }).catch(() => undefined));
