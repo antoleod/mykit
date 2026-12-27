@@ -1,4 +1,4 @@
-const BUILD = 'd583c7c94c86';
+const BUILD = 'd7049f8d342a';
 const CACHE_NAME = 'MyKit-shell-' + BUILD;
 const RUNTIME_CACHE = 'MyKit-static-' + BUILD;
 const BASE = self.location.pathname.replace(/\/sw\.js$/, '');
@@ -13,7 +13,7 @@ const APP_SHELL = [
   "/mykit/favicon.png",
   "/mykit/icon-192.png",
   "/mykit/icon-512.png",
-  "/mykit/AppEntry-df132c66b863dde8238dfab77e0f5ead.js",
+  "/mykit/AppEntry-b8f3d634f76eee87b6aa5c0b46d47382.js",
   "/mykit/assets/assets/mykit-orbit.7de8ac1d999aaeea32d8cd25bf243dc6.jpg",
   "/mykit/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf",
   "/mykit/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialCommunityIcons.6e435534bd35da5fef04168860a9b8fa.ttf",
