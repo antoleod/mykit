@@ -2,6 +2,8 @@ const BUILD = 'd7049f8d342a';
 const CACHE_NAME = 'MyKit-shell-' + BUILD;
 const RUNTIME_CACHE = 'MyKit-static-' + BUILD;
 const BASE = self.location.pathname.replace(/\/sw\.js$/, '');
+// GitHub Pages lets the browser reuse HTML for ten minutes. 'reload' skips that
+// copy, so a new release never precaches the previous index.html.
 const APP_SHELL = [
   "/mykit/",
   "/mykit/index.html",
@@ -22,7 +24,7 @@ const APP_SHELL = [
   "/mykit/_expo/static/js/web/index-a458ed82d99ff1276aadf572c2dd3902.js",
   "/mykit/_expo/static/js/web/index-aabbe6bc1114ccc25ef9bbd2295fb729.js",
   "/mykit/_expo/static/js/web/index-fcf65cafd745acd690c235ded2cffd0c.js"
-];
+].map((url) => new Request(url, { cache: 'reload' }));
 // Expo puts a content hash in these names, so a cached copy can never be stale.
 const HASHED_ASSET = /[.-][a-f0-9]{32}\.[a-z0-9]+$/;
 const STATIC_EXTENSIONS = /\.(js|css|woff2?|ttf|otf|eot|png|jpg|jpeg|gif|svg|ico|webp)(\?.*)?$/i;
