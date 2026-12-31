@@ -1,4 +1,4 @@
-const BUILD = '29643d53bde0';
+const BUILD = 'a4ac3f8ac717';
 const CACHE_NAME = 'MyKit-shell-' + BUILD;
 const RUNTIME_CACHE = 'MyKit-static-' + BUILD;
 const BASE = self.location.pathname.replace(/\/sw\.js$/, '');
@@ -15,20 +15,20 @@ const APP_SHELL = [
   "/mykit/favicon.png",
   "/mykit/icon-192.png",
   "/mykit/icon-512.png",
-  "/mykit/AppEntry-a22f5c9b66130bb05061fa9891d267a9.js",
+  "/mykit/AppEntry-93db5743d36ec2774ac675a31153d97c.js",
   "/mykit/assets/assets/mykit-orbit.67c9bf6b3e3db273b8a706cf70c3e017.jpg",
   "/mykit/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf",
   "/mykit/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialCommunityIcons.6e435534bd35da5fef04168860a9b8fa.ttf",
-  "/mykit/_expo/static/js/web/ForgotPasswordForm-ec4f4a642623455f2c20dfb53160f5ac.js",
-  "/mykit/_expo/static/js/web/HomeScreen-7c7b3938e3e58685705a947efd35d912.js",
-  "/mykit/_expo/static/js/web/imageSync-9b029ff19dd4d505396656d177132c3c.js",
-  "/mykit/_expo/static/js/web/index-77cced8788f40961fe5b99d9f987b23e.js",
-  "/mykit/_expo/static/js/web/index-7a27727334195bc69fa5c63f8e585364.js",
-  "/mykit/_expo/static/js/web/index-85adef36d74d68955a1167c9eb5f866e.js",
-  "/mykit/_expo/static/js/web/index-8a57dc4d8a925e1676347f88bde6523c.js",
-  "/mykit/_expo/static/js/web/MainAppScreen-bd16802b282e894f5f4372f5d37bdf7d.js",
-  "/mykit/_expo/static/js/web/RegisterForm-9230b016945542444acd2b468728db74.js",
-  "/mykit/_expo/static/js/web/__common-c2f8bb89af5c91949bb3c4834eb9c5fc.js",
+  "/mykit/_expo/static/js/web/ForgotPasswordForm-1fc84ce0c0b57e952a9cc35ef31f942f.js",
+  "/mykit/_expo/static/js/web/HomeScreen-8f1ee5ca5b6917b16afea5f0f032617f.js",
+  "/mykit/_expo/static/js/web/imageSync-7bec6bb2ed6ac76f90fcb2544b516c7f.js",
+  "/mykit/_expo/static/js/web/index-1116522a917791ce222088ebba5acc09.js",
+  "/mykit/_expo/static/js/web/index-7f9cdf787fc7befe124f3c210f8d773d.js",
+  "/mykit/_expo/static/js/web/index-c8659f9715f58559c39e90608c83def4.js",
+  "/mykit/_expo/static/js/web/index-f456e20e6860013b94a944c5e57f16de.js",
+  "/mykit/_expo/static/js/web/MainAppScreen-be8e4780e6c261c09def8a46f4499ea4.js",
+  "/mykit/_expo/static/js/web/RegisterForm-9befe528e741d4d91e8543a086afdcc5.js",
+  "/mykit/_expo/static/js/web/__common-2be801cad8adc9ce3d2fc15b43366278.js",
   "/mykit/_expo/static/js/web/__expo-metro-runtime-ea47b717f89e3e290956da6f9acce0d9.js"
 ].map((url) => new Request(url, { cache: 'reload' }));
 // Expo puts a content hash in these names, so a cached copy can never be stale.
